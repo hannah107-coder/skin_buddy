@@ -46,3 +46,6 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+skin_buddy_cloud.local.json
+/android/build/

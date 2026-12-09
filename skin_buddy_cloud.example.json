@@ -1,0 +1,5 @@
+{
+  "SKIN_BUDDY_FIREBASE_API_KEY": "PASTE_WEB_API_KEY",
+  "SKIN_BUDDY_CLOUD_DATABASE_URL": "https://YOUR_PRIVATE_PROJECT-default-rtdb.asia-southeast1.firebasedatabase.app",
+  "SKIN_BUDDY_FIREBASE_BUCKET": ""
+}

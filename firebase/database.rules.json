@@ -1,0 +1,18 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "skinBuddyPrivateV1": {
+      "$uid": {
+        "snapshot": {
+          ".read": "auth != null && auth.uid === $uid && auth.token.email_verified === true",
+          ".write": "auth != null && auth.uid === $uid && auth.token.email_verified === true && newData.exists()",
+          ".validate": "newData.hasChildren(['version', 'payload'])",
+          "version": { ".validate": "newData.isNumber() && newData.val() === 1" },
+          "payload": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 8388608" },
+          "$other": { ".validate": false }
+        }
+      }
+    }
+  }
+}
